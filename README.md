@@ -2,6 +2,12 @@
 
 EduReach Platform is a full-stack college counseling application with a React frontend and a Node.js/Express backend. It includes authentication, an AI chat counselor, and Vapi-based call support.
 
+## 🎥 Project Demo
+
+[![EduReach Demo](https://img.youtube.com/vi/TKtF-8bMUkE/maxresdefault.jpg)](https://www.youtube.com/watch?v=TKtF-8bMUkE)
+
+> Click the image above to watch the full demo.
+
 ## Project Structure
 
 ```text
